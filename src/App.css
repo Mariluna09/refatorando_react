@@ -1,0 +1,7 @@
+.App { transition: all 0.3s ease-in-out; min-height: 100vh; }
+
+.App.light { background-color: #f0f0f0; color: #333; }
+
+.App.dark { background-color: #333; color: #f0f0f0; }
+
+.App button { margin-top: 10px; } 
